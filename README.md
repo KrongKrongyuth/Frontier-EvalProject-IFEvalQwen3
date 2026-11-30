@@ -4,6 +4,8 @@ A class project that measures how well six sizes of Qwen3 follow verifiable
 instructions on [IFEval](https://arxiv.org/abs/2311.07911) (Zhou et al., 2023),
 with thinking mode off and on, on V100 32 GB GPUs.
 
+**Report (slides):** [`report/Qwen3_IFEval_Report.pdf`](report/Qwen3_IFEval_Report.pdf)
+
 The repository contains the IFEval code from
 [google-research/google-research](https://github.com/google-research/google-research/tree/master/instruction_following_eval)
 (first commit, unchanged; its README is now [`IFEVAL_README.md`](IFEVAL_README.md)),
@@ -53,6 +55,7 @@ in [`results/stats/`](results/stats).
 | `results/runs/` | Raw output of all 67 runs (see [`results/runs/README.md`](results/runs/README.md)) |
 | `results/stats/` | Summary tables used in the report |
 | `results/scorer_validation/` | Scorer checked against the paper's GPT-4 responses |
+| `report/Qwen3_IFEval_Report.pdf` | The project report (slides) |
 
 ## What is pinned
 
