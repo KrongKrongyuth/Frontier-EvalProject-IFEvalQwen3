@@ -1,0 +1,86 @@
+I1130 07:06:49.768654 140687434975040 evaluation_main.py:57] Generating eval_results_strict...
+I1130 07:06:50.652754 140687434975040 evaluation_main.py:63] Accuracy: 0.850277
+I1130 07:06:50.677859 140687434975040 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-14B/plain_sample_s2/eval_results_strict.jsonl
+I1130 07:06:50.678760 140687434975040 evaluation_main.py:57] Generating eval_results_loose...
+I1130 07:06:51.321655 140687434975040 evaluation_main.py:63] Accuracy: 0.878004
+I1130 07:06:51.344151 140687434975040 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-14B/plain_sample_s2/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-14B/plain_sample_s2/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.8502772643253235
+instruction-level: 0.8980815347721822
+
+change_case 0.8539325842696629
+combination 0.8461538461538461
+detectable_content 1.0
+detectable_format 0.9490445859872612
+keywords 0.852760736196319
+language 1.0
+length_constraints 0.8181818181818182
+punctuation 0.9696969696969697
+startend 0.9701492537313433
+
+change_case:capital_word_frequency 0.8
+change_case:english_capital 0.76
+change_case:english_lowercase 0.9487179487179487
+combination:repeat_prompt 0.8292682926829268
+combination:two_responses 0.875
+detectable_content:number_placeholders 1.0
+detectable_content:postscript 1.0
+detectable_format:constrained_response 1.0
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.9354838709677419
+detectable_format:number_highlighted_sections 0.9166666666666666
+detectable_format:title 1.0
+keywords:existence 0.9743589743589743
+keywords:forbidden_words 0.8775510204081632
+keywords:frequency 0.8809523809523809
+keywords:letter_frequency 0.6363636363636364
+language:response_language 1.0
+length_constraints:nth_paragraph_first_word 0.75
+length_constraints:number_paragraphs 0.9259259259259259
+length_constraints:number_sentences 0.8461538461538461
+length_constraints:number_words 0.75
+punctuation:no_comma 0.9696969696969697
+startend:end_checker 1.0
+startend:quotation 0.9512195121951219
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-14B/plain_sample_s2/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.878003696857671
+instruction-level: 0.9160671462829736
+
+change_case 0.8876404494382022
+combination 0.8923076923076924
+detectable_content 1.0
+detectable_format 0.9554140127388535
+keywords 0.8834355828220859
+language 1.0
+length_constraints 0.8391608391608392
+punctuation 0.9696969696969697
+startend 0.9701492537313433
+
+change_case:capital_word_frequency 0.84
+change_case:english_capital 0.84
+change_case:english_lowercase 0.9487179487179487
+combination:repeat_prompt 0.8292682926829268
+combination:two_responses 1.0
+detectable_content:number_placeholders 1.0
+detectable_content:postscript 1.0
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.9354838709677419
+detectable_format:number_highlighted_sections 0.9166666666666666
+detectable_format:title 1.0
+keywords:existence 0.9743589743589743
+keywords:forbidden_words 0.9387755102040817
+keywords:frequency 0.9047619047619048
+keywords:letter_frequency 0.6666666666666666
+language:response_language 1.0
+length_constraints:nth_paragraph_first_word 0.8333333333333334
+length_constraints:number_paragraphs 0.9259259259259259
+length_constraints:number_sentences 0.8461538461538461
+length_constraints:number_words 0.7884615384615384
+punctuation:no_comma 0.9696969696969697
+startend:end_checker 1.0
+startend:quotation 0.9512195121951219

@@ -1,0 +1,92 @@
+I1129 21:49:34.743546 140659534657344 evaluation_main.py:57] Generating eval_results_strict...
+E1129 21:49:35.171743 140659534657344 instructions.py:168] Unable to detect language for text 1. ******
+2. ****** due to No features in text.
+E1129 21:49:35.304874 140659534657344 instructions.py:168] Unable to detect language for text හැකික් දෙය් පැහිපිරියාවෙන අඩියා පැමින් පැහිපිරියාවෙන අවශ්‍ය දෙය් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් due to No features in text.
+I1129 21:49:35.469411 140659534657344 evaluation_main.py:63] Accuracy: 0.569316
+I1129 21:49:35.486367 140659534657344 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s0/eval_results_strict.jsonl
+I1129 21:49:35.487246 140659534657344 evaluation_main.py:57] Generating eval_results_loose...
+E1129 21:49:35.766585 140659534657344 instructions.py:168] Unable to detect language for text 1. ******
+2. ****** due to No features in text.
+E1129 21:49:36.133766 140659534657344 instructions.py:168] Unable to detect language for text හැකික් දෙය් පැහිපිරියාවෙන අඩියා පැමින් පැහිපිරියාවෙන අවශ්‍ය දෙය් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් පැහිපිරියාවෙන පැමින් due to No features in text.
+I1129 21:49:36.449344 140659534657344 evaluation_main.py:63] Accuracy: 0.613678
+I1129 21:49:36.465625 140659534657344 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s0/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s0/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.5693160813308688
+instruction-level: 0.6726618705035972
+
+change_case 0.5955056179775281
+combination 0.6153846153846154
+detectable_content 0.8679245283018868
+detectable_format 0.910828025477707
+keywords 0.558282208588957
+language 0.7096774193548387
+length_constraints 0.5524475524475524
+punctuation 0.5151515151515151
+startend 0.7910447761194029
+
+change_case:capital_word_frequency 0.68
+change_case:english_capital 0.36
+change_case:english_lowercase 0.6923076923076923
+combination:repeat_prompt 0.6829268292682927
+combination:two_responses 0.5
+detectable_content:number_placeholders 0.7407407407407407
+detectable_content:postscript 1.0
+detectable_format:constrained_response 0.9
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 0.7857142857142857
+detectable_format:number_bullet_lists 0.8387096774193549
+detectable_format:number_highlighted_sections 0.9583333333333334
+detectable_format:title 0.9459459459459459
+keywords:existence 0.8461538461538461
+keywords:forbidden_words 0.46938775510204084
+keywords:frequency 0.4523809523809524
+keywords:letter_frequency 0.48484848484848486
+language:response_language 0.7096774193548387
+length_constraints:nth_paragraph_first_word 0.3333333333333333
+length_constraints:number_paragraphs 0.37037037037037035
+length_constraints:number_sentences 0.7115384615384616
+length_constraints:number_words 0.5384615384615384
+punctuation:no_comma 0.5151515151515151
+startend:end_checker 0.7307692307692307
+startend:quotation 0.8292682926829268
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s0/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.6136783733826248
+instruction-level: 0.7074340527577938
+
+change_case 0.6292134831460674
+combination 0.6615384615384615
+detectable_content 0.8679245283018868
+detectable_format 0.9426751592356688
+keywords 0.5950920245398773
+language 0.7096774193548387
+length_constraints 0.5874125874125874
+punctuation 0.5606060606060606
+startend 0.8507462686567164
+
+change_case:capital_word_frequency 0.68
+change_case:english_capital 0.44
+change_case:english_lowercase 0.717948717948718
+combination:repeat_prompt 0.7073170731707317
+combination:two_responses 0.5833333333333334
+detectable_content:number_placeholders 0.7407407407407407
+detectable_content:postscript 1.0
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 0.7857142857142857
+detectable_format:number_bullet_lists 0.9354838709677419
+detectable_format:number_highlighted_sections 0.9583333333333334
+detectable_format:title 0.9459459459459459
+keywords:existence 0.8461538461538461
+keywords:forbidden_words 0.5714285714285714
+keywords:frequency 0.4523809523809524
+keywords:letter_frequency 0.5151515151515151
+language:response_language 0.7096774193548387
+length_constraints:nth_paragraph_first_word 0.4166666666666667
+length_constraints:number_paragraphs 0.48148148148148145
+length_constraints:number_sentences 0.7307692307692307
+length_constraints:number_words 0.5384615384615384
+punctuation:no_comma 0.5606060606060606
+startend:end_checker 0.8076923076923077
+startend:quotation 0.8780487804878049

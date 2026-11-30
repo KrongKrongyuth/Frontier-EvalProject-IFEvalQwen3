@@ -1,0 +1,39 @@
+size | plain fail | think fixes (of fails) | plain pass | think breaks (of passes) | empty | empty that plain passed | P-strict think | if empties scored as plain | finished-only think/plain | SE pts | MDE80 pts
+0.6B | 220 | 58 (26%) | 321 | 64 (20%) | 26 | 10 | 58.2% | 60.1% | 61.2%/60.4% | 2.04 | 5.7
+     breaks caused by empty: 10/64; empties that are repetition loops: 26/26; median answer words think 72 vs plain 69; median gen tokens on fixes 486.0 vs non-empty breaks 436.5
+1.7B | 169 | 61 (36%) | 372 | 52 (14%) | 32 | 17 | 70.4% | 73.6% | 74.9%/69.7% | 1.97 | 5.5
+     breaks caused by empty: 17/52; empties that are repetition loops: 31/32; median answer words think 143 vs plain 148; median gen tokens on fixes 884 vs non-empty breaks 813
+4B | 111 | 43 (39%) | 430 | 35 (8%) | 32 | 19 | 81.0% | 84.5% | 86.1%/80.7% | 1.63 | 4.6
+     breaks caused by empty: 19/35; empties that are repetition loops: 32/32; median answer words think 156 vs plain 171; median gen tokens on fixes 876 vs non-empty breaks 993.0
+8B | 93 | 37 (40%) | 448 | 39 (9%) | 24 | 15 | 82.4% | 85.2% | 86.3%/83.8% | 1.61 | 4.5
+     breaks caused by empty: 15/39; empties that are repetition loops: 23/24; median answer words think 141 vs plain 165; median gen tokens on fixes 975 vs non-empty breaks 800.0
+14B | 73 | 25 (34%) | 468 | 24 (5%) | 11 | 8 | 86.7% | 88.2% | 88.5%/86.8% | 1.30 | 3.6
+     breaks caused by empty: 8/24; empties that are repetition loops: 9/11; median answer words think 153.5 vs plain 164.0; median gen tokens on fixes 720 vs non-empty breaks 749.0
+
+instruction-level flips on finished prompts, summed over 5 sizes: type | think better | plain better | net
+punctuation:no_comma | 9 | 26 | -17
+combination:repeat_prompt | 9 | 24 | -15
+startend:quotation | 6 | 12 | -6
+detectable_format:number_highlighted_sections | 9 | 11 | -2
+combination:two_responses | 11 | 12 | -1
+change_case:english_capital | 14 | 13 | +1
+change_case:capital_word_frequency | 9 | 7 | +2
+length_constraints:nth_paragraph_first_word | 6 | 4 | +2
+keywords:existence | 14 | 11 | +3
+detectable_format:number_bullet_lists | 13 | 10 | +3
+language:response_language | 5 | 2 | +3
+startend:end_checker | 8 | 3 | +5
+detectable_format:json_format | 8 | 2 | +6
+length_constraints:number_paragraphs | 19 | 13 | +6
+keywords:frequency | 16 | 9 | +7
+length_constraints:number_sentences | 20 | 13 | +7
+change_case:english_lowercase | 16 | 8 | +8
+keywords:letter_frequency | 10 | 2 | +8
+detectable_content:number_placeholders | 13 | 0 | +13
+length_constraints:number_words | 34 | 13 | +21
+keywords:forbidden_words | 34 | 10 | +24
+counterfactual (empties scored as plain) 0.6B: delta +0.7 pts, t 0.38, p 0.706
+counterfactual (empties scored as plain) 1.7B: delta +4.8 pts, t 2.67, p 0.00762
+counterfactual (empties scored as plain) 4B: delta +5.0 pts, t 3.55, p 0.000381
+counterfactual (empties scored as plain) 8B: delta +2.4 pts, t 1.67, p 0.0955
+counterfactual (empties scored as plain) 14B: delta +1.7 pts, t 1.41, p 0.159

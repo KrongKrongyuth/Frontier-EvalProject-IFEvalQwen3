@@ -1,0 +1,86 @@
+I1129 23:07:44.448519 140577055881024 evaluation_main.py:57] Generating eval_results_strict...
+I1129 23:07:45.181337 140577055881024 evaluation_main.py:63] Accuracy: 0.550832
+I1129 23:07:45.196311 140577055881024 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s1/eval_results_strict.jsonl
+I1129 23:07:45.197233 140577055881024 evaluation_main.py:57] Generating eval_results_loose...
+I1129 23:07:46.002356 140577055881024 evaluation_main.py:63] Accuracy: 0.608133
+I1129 23:07:46.018025 140577055881024 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s1/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s1/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.5508317929759704
+instruction-level: 0.670263788968825
+
+change_case 0.6179775280898876
+combination 0.6307692307692307
+detectable_content 0.8113207547169812
+detectable_format 0.910828025477707
+keywords 0.5521472392638037
+language 0.6129032258064516
+length_constraints 0.5734265734265734
+punctuation 0.45454545454545453
+startend 0.835820895522388
+
+change_case:capital_word_frequency 0.6
+change_case:english_capital 0.48
+change_case:english_lowercase 0.717948717948718
+combination:repeat_prompt 0.6829268292682927
+combination:two_responses 0.5416666666666666
+detectable_content:number_placeholders 0.6296296296296297
+detectable_content:postscript 1.0
+detectable_format:constrained_response 0.9
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 0.8571428571428571
+detectable_format:number_bullet_lists 0.8387096774193549
+detectable_format:number_highlighted_sections 0.9375
+detectable_format:title 0.9459459459459459
+keywords:existence 0.8461538461538461
+keywords:forbidden_words 0.42857142857142855
+keywords:frequency 0.47619047619047616
+keywords:letter_frequency 0.48484848484848486
+language:response_language 0.6129032258064516
+length_constraints:nth_paragraph_first_word 0.25
+length_constraints:number_paragraphs 0.37037037037037035
+length_constraints:number_sentences 0.75
+length_constraints:number_words 0.5769230769230769
+punctuation:no_comma 0.45454545454545453
+startend:end_checker 0.8846153846153846
+startend:quotation 0.8048780487804879
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s1/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.6081330868761553
+instruction-level: 0.7158273381294964
+
+change_case 0.6629213483146067
+combination 0.676923076923077
+detectable_content 0.8113207547169812
+detectable_format 0.9299363057324841
+keywords 0.6073619631901841
+language 0.6129032258064516
+length_constraints 0.6223776223776224
+punctuation 0.5606060606060606
+startend 0.9104477611940298
+
+change_case:capital_word_frequency 0.64
+change_case:english_capital 0.52
+change_case:english_lowercase 0.7692307692307693
+combination:repeat_prompt 0.7073170731707317
+combination:two_responses 0.625
+detectable_content:number_placeholders 0.6296296296296297
+detectable_content:postscript 1.0
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 0.8571428571428571
+detectable_format:number_bullet_lists 0.8709677419354839
+detectable_format:number_highlighted_sections 0.9375
+detectable_format:title 0.9459459459459459
+keywords:existence 0.8461538461538461
+keywords:forbidden_words 0.5510204081632653
+keywords:frequency 0.5238095238095238
+keywords:letter_frequency 0.5151515151515151
+language:response_language 0.6129032258064516
+length_constraints:nth_paragraph_first_word 0.3333333333333333
+length_constraints:number_paragraphs 0.5185185185185185
+length_constraints:number_sentences 0.7884615384615384
+length_constraints:number_words 0.5769230769230769
+punctuation:no_comma 0.5606060606060606
+startend:end_checker 0.9615384615384616
+startend:quotation 0.8780487804878049

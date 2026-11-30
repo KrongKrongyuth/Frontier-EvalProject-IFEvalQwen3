@@ -1,0 +1,1 @@
+Abandoned at batch 16: OOM with 8192 new tokens (0.6B/1.7B jobs 33946/33947 at ~30 GB allocated; 4B job 33902 cancelled pre-emptively at 96/541). Restarted from scratch as thinking_greedy_r1 with --batch_size 8; kept to measure batch-size sensitivity on overlapping items.

@@ -1,0 +1,24 @@
+{
+ "args": {
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "input_data": "instruction_following_eval/data/input_data.jsonl",
+  "output_dir": "/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-4B/thinking_greedy_r1",
+  "dtype": "float16",
+  "attn_implementation": "sdpa",
+  "enable_thinking": true,
+  "max_new_tokens": 4096,
+  "batch_size": 8,
+  "system_prompt": null,
+  "seed": 0,
+  "limit": null
+ },
+ "simulation": {
+  "simulated_from": "/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-4B/thinking_greedy_r1",
+  "cap": 4096,
+  "cut_at_cap": 44,
+  "empty_response": 35,
+  "unclosed_think": 35,
+  "retokenize_mismatch": 25
+ }
+}

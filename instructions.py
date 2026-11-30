@@ -26,6 +26,13 @@ import langdetect
 
 from instruction_following_eval import instructions_util
 
+# langdetect samples n-grams at random on every call and is unseeded by default,
+# so short or ambiguous responses (e.g. "inscriptions", "seaside haven
+# properties") get a different language on different runs, which flips the
+# change_case:english_* and language:response_language verdicts. A fixed seed
+# makes each text always map to the same language.
+langdetect.DetectorFactory.seed = 0
+
 
 _InstructionArgsDtype = Optional[Dict[str, Union[int, str, Sequence[str]]]]
 
@@ -1334,15 +1341,19 @@ class LetterFrequencyChecker(Instruction):
     Returns:
       A string representing the instruction description.
     """
-    if (
-        not letter
-        or len(letter) > 1
-        or ord(letter.lower()) < 97
-        or ord(letter.lower()) > 122
-    ):
+    # Only draw a random letter when none is given. A supplied character that
+    # is not a-z (e.g. '#' or '!' in the released data) used to be silently
+    # replaced by a random letter, which made scoring non-deterministic and
+    # checked a different character than the prompt asked for.
+    if letter is None or not letter.strip():
       self._letter = random.choice(list(string.ascii_letters))
     else:
       self._letter = letter.strip()
+      if len(self._letter) != 1:
+        raise ValueError(
+            "The letter to count must be a single character, but"
+            f" {letter!r} is given."
+        )
     self._letter = self._letter.lower()
 
     self._frequency = let_frequency

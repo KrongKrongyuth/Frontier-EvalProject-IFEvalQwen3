@@ -1,0 +1,86 @@
+I1130 02:05:07.401312 140252617238336 evaluation_main.py:57] Generating eval_results_strict...
+I1130 02:05:09.312174 140252617238336 evaluation_main.py:63] Accuracy: 0.689464
+I1130 02:05:09.336515 140252617238336 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_sample_s0/eval_results_strict.jsonl
+I1130 02:05:09.337413 140252617238336 evaluation_main.py:57] Generating eval_results_loose...
+I1130 02:05:10.182130 140252617238336 evaluation_main.py:63] Accuracy: 0.731978
+I1130 02:05:10.205895 140252617238336 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_sample_s0/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_sample_s0/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.6894639556377079
+instruction-level: 0.762589928057554
+
+change_case 0.7191011235955056
+combination 0.6153846153846154
+detectable_content 0.9433962264150944
+detectable_format 0.9426751592356688
+keywords 0.7484662576687117
+language 0.8709677419354839
+length_constraints 0.7132867132867133
+punctuation 0.45454545454545453
+startend 0.7910447761194029
+
+change_case:capital_word_frequency 0.72
+change_case:english_capital 0.52
+change_case:english_lowercase 0.8461538461538461
+combination:repeat_prompt 0.5853658536585366
+combination:two_responses 0.6666666666666666
+detectable_content:number_placeholders 0.9259259259259259
+detectable_content:postscript 0.9615384615384616
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 1.0
+detectable_format:number_bullet_lists 0.8709677419354839
+detectable_format:number_highlighted_sections 0.9375
+detectable_format:title 0.9459459459459459
+keywords:existence 0.9230769230769231
+keywords:forbidden_words 0.6938775510204082
+keywords:frequency 0.7619047619047619
+keywords:letter_frequency 0.6060606060606061
+language:response_language 0.8709677419354839
+length_constraints:nth_paragraph_first_word 0.5
+length_constraints:number_paragraphs 0.7037037037037037
+length_constraints:number_sentences 0.6923076923076923
+length_constraints:number_words 0.7884615384615384
+punctuation:no_comma 0.45454545454545453
+startend:end_checker 0.7692307692307693
+startend:quotation 0.8048780487804879
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_sample_s0/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.7319778188539742
+instruction-level: 0.7997601918465228
+
+change_case 0.7640449438202247
+combination 0.6615384615384615
+detectable_content 0.9433962264150944
+detectable_format 0.9554140127388535
+keywords 0.7914110429447853
+language 0.9032258064516129
+length_constraints 0.7552447552447552
+punctuation 0.5606060606060606
+startend 0.8059701492537313
+
+change_case:capital_word_frequency 0.8
+change_case:english_capital 0.56
+change_case:english_lowercase 0.8717948717948718
+combination:repeat_prompt 0.6097560975609756
+combination:two_responses 0.75
+detectable_content:number_placeholders 0.9259259259259259
+detectable_content:postscript 0.9615384615384616
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 1.0
+detectable_format:number_bullet_lists 0.9354838709677419
+detectable_format:number_highlighted_sections 0.9375
+detectable_format:title 0.9459459459459459
+keywords:existence 0.9230769230769231
+keywords:forbidden_words 0.7959183673469388
+keywords:frequency 0.7857142857142857
+keywords:letter_frequency 0.6363636363636364
+language:response_language 0.9032258064516129
+length_constraints:nth_paragraph_first_word 0.5833333333333334
+length_constraints:number_paragraphs 0.7037037037037037
+length_constraints:number_sentences 0.7692307692307693
+length_constraints:number_words 0.8076923076923077
+punctuation:no_comma 0.5606060606060606
+startend:end_checker 0.8076923076923077
+startend:quotation 0.8048780487804879

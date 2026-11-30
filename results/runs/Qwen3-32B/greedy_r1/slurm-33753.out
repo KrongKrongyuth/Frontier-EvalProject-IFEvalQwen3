@@ -1,0 +1,110 @@
+host=ist-gpu-10 job=33753 model=Qwen/Qwen3-32B revision=9216db5781bf21249d130ec9da846c4624c16137
+index, name, memory.total [MiB], driver_version
+0, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+1, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+2, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+3, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+Loading checkpoint shards:   0%|          | 0/17 [00:00<?, ?it/s]Loading checkpoint shards:   6%|▌         | 1/17 [00:25<06:53, 25.85s/it]Loading checkpoint shards:  12%|█▏        | 2/17 [00:53<06:47, 27.16s/it]Loading checkpoint shards:  18%|█▊        | 3/17 [01:33<07:39, 32.80s/it]Loading checkpoint shards:  24%|██▎       | 4/17 [02:16<08:00, 36.99s/it]Loading checkpoint shards:  29%|██▉       | 5/17 [03:07<08:24, 42.04s/it]Loading checkpoint shards:  35%|███▌      | 6/17 [04:00<08:23, 45.74s/it]Loading checkpoint shards:  41%|████      | 7/17 [04:51<07:53, 47.34s/it]Loading checkpoint shards:  47%|████▋     | 8/17 [05:40<07:11, 47.96s/it]Loading checkpoint shards:  53%|█████▎    | 9/17 [06:35<06:40, 50.08s/it]Loading checkpoint shards:  59%|█████▉    | 10/17 [07:31<06:03, 51.92s/it]Loading checkpoint shards:  65%|██████▍   | 11/17 [08:27<05:18, 53.05s/it]Loading checkpoint shards:  71%|███████   | 12/17 [09:24<04:31, 54.28s/it]Loading checkpoint shards:  76%|███████▋  | 13/17 [10:20<03:39, 54.83s/it]Loading checkpoint shards:  82%|████████▏ | 14/17 [11:15<02:44, 54.93s/it]Loading checkpoint shards:  88%|████████▊ | 15/17 [12:11<01:50, 55.38s/it]Loading checkpoint shards:  94%|█████████▍| 16/17 [13:07<00:55, 55.50s/it]Loading checkpoint shards: 100%|██████████| 17/17 [13:51<00:00, 52.02s/it]Loading checkpoint shards: 100%|██████████| 17/17 [13:51<00:00, 48.92s/it]
+=== Exact model input for the first prompt ===
+<|im_start|>user
+Write a 300+ word summary of the wikipedia page "https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part 1*, *highlighted section part 2*, *highlighted section part 3*.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+=== end ===
+541 prompts, 0 already done, 541 to generate
+[15:58:35] 8/541 done, 242s
+[16:00:11] 16/541 done, 337s
+[16:01:41] 24/541 done, 427s
+[16:03:20] 32/541 done, 526s
+[16:07:39] 40/541 done, 786s
+[16:13:24] 48/541 done, 1130s
+[16:15:15] 56/541 done, 1241s
+[16:17:39] 64/541 done, 1385s
+[16:20:18] 72/541 done, 1545s
+[16:21:05] 80/541 done, 1591s
+[16:28:26] 88/541 done, 2032s
+[16:35:48] 96/541 done, 2475s
+[16:43:10] 104/541 done, 2916s
+[16:46:45] 112/541 done, 3131s
+[16:47:18] 120/541 done, 3165s
+[16:50:19] 128/541 done, 3346s
+[16:54:35] 136/541 done, 3602s
+[17:01:49] 144/541 done, 4036s
+[17:04:04] 152/541 done, 4170s
+[17:06:18] 160/541 done, 4304s
+[17:09:22] 168/541 done, 4489s
+[17:10:48] 176/541 done, 4575s
+[17:12:04] 184/541 done, 4650s
+[17:13:56] 192/541 done, 4763s
+[17:15:59] 200/541 done, 4886s
+[17:17:23] 208/541 done, 4969s
+[17:19:52] 216/541 done, 5119s
+[17:21:29] 224/541 done, 5215s
+[17:24:30] 232/541 done, 5396s
+[17:26:48] 240/541 done, 5534s
+[17:29:43] 248/541 done, 5710s
+[17:32:04] 256/541 done, 5850s
+[17:37:43] 264/541 done, 6189s
+[17:40:17] 272/541 done, 6343s
+[17:41:41] 280/541 done, 6427s
+[17:43:51] 288/541 done, 6558s
+[17:45:11] 296/541 done, 6637s
+[17:48:16] 304/541 done, 6823s
+[17:50:02] 312/541 done, 6929s
+[17:51:01] 320/541 done, 6987s
+[17:53:58] 328/541 done, 7164s
+[17:56:38] 336/541 done, 7325s
+[17:59:59] 344/541 done, 7526s
+[18:01:18] 352/541 done, 7604s
+[18:07:21] 360/541 done, 7968s
+[18:08:27] 368/541 done, 8033s
+[18:12:27] 376/541 done, 8273s
+[18:15:33] 384/541 done, 8459s
+[18:17:22] 392/541 done, 8568s
+[18:20:23] 400/541 done, 8749s
+[18:22:16] 408/541 done, 8862s
+[18:24:54] 416/541 done, 9021s
+[18:26:48] 424/541 done, 9134s
+[18:30:32] 432/541 done, 9359s
+[18:31:53] 440/541 done, 9439s
+[18:33:27] 448/541 done, 9534s
+[18:40:44] 456/541 done, 9970s
+[18:43:14] 464/541 done, 10120s
+[18:50:30] 472/541 done, 10557s
+[18:57:46] 480/541 done, 10992s
+[19:00:43] 488/541 done, 11169s
+[19:02:40] 496/541 done, 11286s
+[19:04:28] 504/541 done, 11395s
+[19:09:37] 512/541 done, 11703s
+[19:10:35] 520/541 done, 11762s
+[19:12:33] 528/541 done, 11879s
+[19:14:16] 536/541 done, 11983s
+[19:16:13] 541/541 done, 12099s
+{
+  "num_items": 541,
+  "truncated_at_max_new_tokens": 8,
+  "removed_think_block": 0,
+  "unclosed_think": 0,
+  "empty_response": 0,
+  "mean_new_tokens": 360.1,
+  "max_new_tokens_seen": 2048
+}
+{
+  "generated": 541,
+  "wall_seconds": 12099.4,
+  "gpu_hours": 13.444,
+  "num_gpus": 4,
+  "slurm_job_id": "33753",
+  "finished_at": "2026-11-25T19:16:13"
+}
+total GPU-hours over 1 session(s): 13.444
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-32B/greedy_r1/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.8410351201478743
+instruction-level: 0.8896882494004796
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-32B/greedy_r1/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.8798521256931608
+instruction-level: 0.9172661870503597

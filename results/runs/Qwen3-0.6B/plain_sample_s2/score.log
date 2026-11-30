@@ -1,0 +1,88 @@
+I1130 02:56:33.923199 140688654878528 evaluation_main.py:57] Generating eval_results_strict...
+E1130 02:56:36.065793 140688654878528 instructions.py:168] Unable to detect language for text හැස්මන් රියුණුවා යැයි රියුණුවා යැයි රියුණුවා යැයි රියුණුවා යැයි රියුණුවා යැයි රියුණුවා යැයි due to No features in text.
+I1130 02:56:36.241131 140688654878528 evaluation_main.py:63] Accuracy: 0.554529
+I1130 02:56:36.260570 140688654878528 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s2/eval_results_strict.jsonl
+I1130 02:56:36.261453 140688654878528 evaluation_main.py:57] Generating eval_results_loose...
+E1130 02:56:36.753720 140688654878528 instructions.py:168] Unable to detect language for text හැස්මන් රියුණුවා යැයි රියුණුවා යැයි රියුණුවා යැයි රියුණුවා යැයි රියුණුවා යැයි රියුණුවා යැයි due to No features in text.
+I1130 02:56:37.159027 140688654878528 evaluation_main.py:63] Accuracy: 0.606285
+I1130 02:56:37.178049 140688654878528 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s2/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s2/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.5545286506469501
+instruction-level: 0.6654676258992805
+
+change_case 0.6179775280898876
+combination 0.6461538461538462
+detectable_content 0.8490566037735849
+detectable_format 0.8726114649681529
+keywords 0.5398773006134969
+language 0.6129032258064516
+length_constraints 0.5804195804195804
+punctuation 0.45454545454545453
+startend 0.835820895522388
+
+change_case:capital_word_frequency 0.68
+change_case:english_capital 0.48
+change_case:english_lowercase 0.6666666666666666
+combination:repeat_prompt 0.6585365853658537
+combination:two_responses 0.625
+detectable_content:number_placeholders 0.7407407407407407
+detectable_content:postscript 0.9615384615384616
+detectable_format:constrained_response 0.9
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.6774193548387096
+detectable_format:number_highlighted_sections 0.9166666666666666
+detectable_format:title 0.918918918918919
+keywords:existence 0.8205128205128205
+keywords:forbidden_words 0.4897959183673469
+keywords:frequency 0.42857142857142855
+keywords:letter_frequency 0.42424242424242425
+language:response_language 0.6129032258064516
+length_constraints:nth_paragraph_first_word 0.4166666666666667
+length_constraints:number_paragraphs 0.37037037037037035
+length_constraints:number_sentences 0.75
+length_constraints:number_words 0.5576923076923077
+punctuation:no_comma 0.45454545454545453
+startend:end_checker 0.8461538461538461
+startend:quotation 0.8292682926829268
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/plain_sample_s2/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.6062846580406654
+instruction-level: 0.7062350119904077
+
+change_case 0.6629213483146067
+combination 0.7076923076923077
+detectable_content 0.8490566037735849
+detectable_format 0.9044585987261147
+keywords 0.5950920245398773
+language 0.6129032258064516
+length_constraints 0.6153846153846154
+punctuation 0.5303030303030303
+startend 0.8656716417910447
+
+change_case:capital_word_frequency 0.68
+change_case:english_capital 0.52
+change_case:english_lowercase 0.7435897435897436
+combination:repeat_prompt 0.7073170731707317
+combination:two_responses 0.7083333333333334
+detectable_content:number_placeholders 0.7407407407407407
+detectable_content:postscript 0.9615384615384616
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.7741935483870968
+detectable_format:number_highlighted_sections 0.9166666666666666
+detectable_format:title 0.918918918918919
+keywords:existence 0.8205128205128205
+keywords:forbidden_words 0.6326530612244898
+keywords:frequency 0.4523809523809524
+keywords:letter_frequency 0.45454545454545453
+language:response_language 0.6129032258064516
+length_constraints:nth_paragraph_first_word 0.5
+length_constraints:number_paragraphs 0.5185185185185185
+length_constraints:number_sentences 0.75
+length_constraints:number_words 0.5576923076923077
+punctuation:no_comma 0.5303030303030303
+startend:end_checker 0.8846153846153846
+startend:quotation 0.8536585365853658

@@ -1,0 +1,86 @@
+I1129 20:46:52.458728 139957802043200 evaluation_main.py:57] Generating eval_results_strict...
+I1129 20:52:34.249587 139957802043200 evaluation_main.py:63] Accuracy: 0.696858
+I1129 20:52:34.278597 139957802043200 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_greedy_r1_cap4096_sim/eval_results_strict.jsonl
+I1129 20:52:34.279676 139957802043200 evaluation_main.py:57] Generating eval_results_loose...
+I1129 20:52:34.993762 139957802043200 evaluation_main.py:63] Accuracy: 0.726433
+I1129 20:52:35.018971 139957802043200 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_greedy_r1_cap4096_sim/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_greedy_r1_cap4096_sim/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.6968576709796673
+instruction-level: 0.7541966426858513
+
+change_case 0.7528089887640449
+combination 0.6461538461538462
+detectable_content 0.9056603773584906
+detectable_format 0.9171974522292994
+keywords 0.7177914110429447
+language 0.8387096774193549
+length_constraints 0.6783216783216783
+punctuation 0.4696969696969697
+startend 0.8507462686567164
+
+change_case:capital_word_frequency 0.64
+change_case:english_capital 0.8
+change_case:english_lowercase 0.7948717948717948
+combination:repeat_prompt 0.5609756097560976
+combination:two_responses 0.7916666666666666
+detectable_content:number_placeholders 0.9259259259259259
+detectable_content:postscript 0.8846153846153846
+detectable_format:constrained_response 1.0
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.8064516129032258
+detectable_format:number_highlighted_sections 0.9166666666666666
+detectable_format:title 0.972972972972973
+keywords:existence 0.8461538461538461
+keywords:forbidden_words 0.6530612244897959
+keywords:frequency 0.8095238095238095
+keywords:letter_frequency 0.5454545454545454
+language:response_language 0.8387096774193549
+length_constraints:nth_paragraph_first_word 0.5833333333333334
+length_constraints:number_paragraphs 0.5925925925925926
+length_constraints:number_sentences 0.7307692307692307
+length_constraints:number_words 0.6923076923076923
+punctuation:no_comma 0.4696969696969697
+startend:end_checker 0.9230769230769231
+startend:quotation 0.8048780487804879
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_greedy_r1_cap4096_sim/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.7264325323475046
+instruction-level: 0.7817745803357314
+
+change_case 0.7528089887640449
+combination 0.6923076923076923
+detectable_content 0.9056603773584906
+detectable_format 0.9299363057324841
+keywords 0.754601226993865
+language 0.8387096774193549
+length_constraints 0.7202797202797203
+punctuation 0.5303030303030303
+startend 0.8805970149253731
+
+change_case:capital_word_frequency 0.64
+change_case:english_capital 0.8
+change_case:english_lowercase 0.7948717948717948
+combination:repeat_prompt 0.5853658536585366
+combination:two_responses 0.875
+detectable_content:number_placeholders 0.9259259259259259
+detectable_content:postscript 0.8846153846153846
+detectable_format:constrained_response 1.0
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.8709677419354839
+detectable_format:number_highlighted_sections 0.9166666666666666
+detectable_format:title 0.972972972972973
+keywords:existence 0.8461538461538461
+keywords:forbidden_words 0.7551020408163265
+keywords:frequency 0.8333333333333334
+keywords:letter_frequency 0.5454545454545454
+language:response_language 0.8387096774193549
+length_constraints:nth_paragraph_first_word 0.6666666666666666
+length_constraints:number_paragraphs 0.5925925925925926
+length_constraints:number_sentences 0.8076923076923077
+length_constraints:number_words 0.7115384615384616
+punctuation:no_comma 0.5303030303030303
+startend:end_checker 0.9615384615384616
+startend:quotation 0.8292682926829268

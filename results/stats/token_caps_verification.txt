@@ -1,0 +1,8 @@
+raw_output identical: 540/541
+scored response identical: 541/541
+strict: prompt-level real 57.30 sim 57.30, verdicts differ on 0 prompts
+loose: prompt-level real 59.52 sim 59.52, verdicts differ on 0 prompts
+
+Real run: runs/Qwen3-0.6B/thinking_greedy_cap2048 (job 34642, batch 8, 0.84 GPU-h).
+Simulated: runs/Qwen3-0.6B/thinking_greedy_r1_cap2048_sim (simulate_token_caps.py on the 8192 run).
+The single raw_output difference does not reach the scored response.

@@ -1,0 +1,103 @@
+host=ist-gpu-13 job=34650 model=Qwen/Qwen3-4B revision=1cfa9a7208912126459214e8b04321603b3df60c
+index, name, memory.total [MiB], driver_version
+0, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [01:22<02:45, 82.60s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [02:39<01:19, 79.04s/it]Loading checkpoint shards: 100%|██████████| 3/3 [02:41<00:00, 44.04s/it]Loading checkpoint shards: 100%|██████████| 3/3 [02:41<00:00, 53.84s/it]
+=== Exact model input for the first prompt ===
+<|im_start|>user
+Write a 300+ word summary of the wikipedia page "https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part 1*, *highlighted section part 2*, *highlighted section part 3*.<|im_end|>
+<|im_start|>assistant
+
+=== end ===
+541 prompts, 0 already done, 541 to generate
+[21:23:58] 8/541 done, 158s
+[21:24:44] 16/541 done, 204s
+[21:27:37] 24/541 done, 376s
+[21:29:12] 32/541 done, 471s
+[21:30:34] 40/541 done, 553s
+[21:31:46] 48/541 done, 625s
+[21:32:49] 56/541 done, 688s
+[21:50:51] 64/541 done, 1771s
+[21:53:17] 72/541 done, 1917s
+[21:54:43] 80/541 done, 2002s
+[21:57:00] 88/541 done, 2139s
+[22:15:00] 96/541 done, 3219s
+[22:33:00] 104/541 done, 4299s
+[22:34:34] 112/541 done, 4393s
+[22:34:59] 120/541 done, 4419s
+[22:37:27] 128/541 done, 4566s
+[22:39:44] 136/541 done, 4703s
+[22:57:19] 144/541 done, 5758s
+[22:58:44] 152/541 done, 5843s
+[22:59:50] 160/541 done, 5909s
+[23:01:36] 168/541 done, 6016s
+[23:03:54] 176/541 done, 6153s
+[23:05:36] 184/541 done, 6255s
+[23:11:59] 192/541 done, 6638s
+[23:14:11] 200/541 done, 6771s
+[23:15:26] 208/541 done, 6845s
+[23:16:28] 216/541 done, 6907s
+[23:17:07] 224/541 done, 6947s
+[23:18:36] 232/541 done, 7036s
+[23:20:06] 240/541 done, 7125s
+[23:22:36] 248/541 done, 7275s
+[23:30:06] 256/541 done, 7725s
+[23:32:46] 264/541 done, 7885s
+[23:35:19] 272/541 done, 8038s
+[23:36:54] 280/541 done, 8134s
+[23:37:53] 288/541 done, 8193s
+[23:38:56] 296/541 done, 8255s
+[23:40:46] 304/541 done, 8365s
+[23:44:43] 312/541 done, 8603s
+[23:45:44] 320/541 done, 8663s
+[23:48:12] 328/541 done, 8811s
+[00:05:43] 336/541 done, 9863s
+[00:07:02] 344/541 done, 9941s
+[00:11:36] 352/541 done, 10215s
+[00:29:07] 360/541 done, 11266s
+[00:35:02] 368/541 done, 11622s
+[00:37:09] 376/541 done, 11748s
+[00:39:48] 384/541 done, 11907s
+[00:57:18] 392/541 done, 12957s
+[01:00:06] 400/541 done, 13125s
+[01:06:56] 408/541 done, 13535s
+[01:10:21] 416/541 done, 13740s
+[01:12:48] 424/541 done, 13888s
+[01:21:03] 432/541 done, 14383s
+[01:38:56] 440/541 done, 15456s
+[01:40:23] 448/541 done, 15543s
+[01:53:33] 456/541 done, 16332s
+[01:54:33] 464/541 done, 16393s
+[01:58:43] 472/541 done, 16642s
+[02:02:42] 480/541 done, 16882s
+[02:04:51] 488/541 done, 17010s
+[02:06:17] 496/541 done, 17096s
+[02:07:33] 504/541 done, 17172s
+[02:08:42] 512/541 done, 17241s
+[02:18:05] 520/541 done, 17804s
+[02:19:05] 528/541 done, 17864s
+[02:27:16] 536/541 done, 18356s
+[02:29:05] 541/541 done, 18464s
+{
+  "num_items": 541,
+  "truncated_at_max_new_tokens": 9,
+  "removed_think_block": 536,
+  "unclosed_think": 5,
+  "empty_response": 5,
+  "mean_new_tokens": 1151.8,
+  "max_new_tokens_seen": 8192
+}
+{
+  "generated": 541,
+  "wall_seconds": 18464.4,
+  "gpu_hours": 5.129,
+  "num_gpus": 1,
+  "slurm_job_id": "34650",
+  "finished_at": "2026-11-30T02:29:05"
+}
+total GPU-hours over 1 session(s): 5.129
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-4B/thinking_sample_s0/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.822550831792976
+instruction-level: 0.8717026378896883
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-4B/thinking_sample_s0/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.8502772643253235
+instruction-level: 0.8908872901678657

@@ -1,0 +1,104 @@
+host=ist-gpu-13 job=34693 model=Qwen/Qwen3-14B revision=40c069824f4251a91eefaf281ebe4c544efd3e18
+index, name, memory.total [MiB], driver_version
+0, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+1, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:54<06:18, 54.13s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [01:49<05:29, 54.90s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [02:45<04:36, 55.25s/it]Loading checkpoint shards:  50%|█████     | 4/8 [03:39<03:39, 54.88s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [04:34<02:44, 54.87s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [05:29<01:49, 54.96s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [06:25<00:55, 55.38s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:52<00:00, 46.23s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:52<00:00, 51.55s/it]
+=== Exact model input for the first prompt ===
+<|im_start|>user
+Write a 300+ word summary of the wikipedia page "https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part 1*, *highlighted section part 2*, *highlighted section part 3*.<|im_end|>
+<|im_start|>assistant
+
+=== end ===
+541 prompts, 0 already done, 541 to generate
+[05:16:33] 8/541 done, 237s
+[05:17:54] 16/541 done, 319s
+[05:19:51] 24/541 done, 435s
+[05:21:08] 32/541 done, 512s
+[05:23:15] 40/541 done, 639s
+[05:25:07] 48/541 done, 751s
+[05:26:55] 56/541 done, 860s
+[05:28:32] 64/541 done, 956s
+[05:35:46] 72/541 done, 1390s
+[05:37:07] 80/541 done, 1471s
+[05:38:19] 88/541 done, 1544s
+[06:04:55] 96/541 done, 3140s
+[06:07:57] 104/541 done, 3321s
+[06:10:52] 112/541 done, 3496s
+[06:11:49] 120/541 done, 3553s
+[06:14:35] 128/541 done, 3719s
+[06:17:24] 136/541 done, 3888s
+[06:43:33] 144/541 done, 5457s
+[06:44:59] 152/541 done, 5544s
+[06:46:37] 160/541 done, 5641s
+[06:48:59] 168/541 done, 5783s
+[06:51:04] 176/541 done, 5908s
+[06:52:25] 184/541 done, 5989s
+[06:53:57] 192/541 done, 6081s
+[06:55:32] 200/541 done, 6176s
+[06:57:02] 208/541 done, 6266s
+[06:58:31] 216/541 done, 6355s
+[07:00:12] 224/541 done, 6456s
+[07:02:26] 232/541 done, 6590s
+[07:05:25] 240/541 done, 6769s
+[07:08:46] 248/541 done, 6970s
+[07:10:24] 256/541 done, 7068s
+[07:14:50] 264/541 done, 7334s
+[07:17:25] 272/541 done, 7489s
+[07:18:53] 280/541 done, 7577s
+[07:20:54] 288/541 done, 7698s
+[07:24:39] 296/541 done, 7923s
+[07:27:42] 304/541 done, 8106s
+[07:29:25] 312/541 done, 8209s
+[07:32:34] 320/541 done, 8398s
+[07:35:53] 328/541 done, 8597s
+[08:01:58] 336/541 done, 10162s
+[08:04:01] 344/541 done, 10285s
+[08:12:16] 352/541 done, 10781s
+[08:18:32] 360/541 done, 11156s
+[08:19:47] 368/541 done, 11231s
+[08:24:15] 376/541 done, 11499s
+[08:27:32] 384/541 done, 11696s
+[08:53:36] 392/541 done, 13260s
+[08:57:17] 400/541 done, 13481s
+[09:04:54] 408/541 done, 13938s
+[09:10:34] 416/541 done, 14278s
+[09:12:17] 424/541 done, 14381s
+[09:15:45] 432/541 done, 14589s
+[09:16:51] 440/541 done, 14655s
+[09:19:38] 448/541 done, 14822s
+[09:25:36] 456/541 done, 15180s
+[09:32:21] 464/541 done, 15585s
+[09:39:54] 472/541 done, 16038s
+[09:46:46] 480/541 done, 16450s
+[09:49:41] 488/541 done, 16626s
+[09:52:01] 496/541 done, 16765s
+[09:54:09] 504/541 done, 16893s
+[09:56:36] 512/541 done, 17040s
+[09:57:51] 520/541 done, 17115s
+[10:01:06] 528/541 done, 17310s
+[10:07:13] 536/541 done, 17677s
+[10:08:18] 541/541 done, 17742s
+{
+  "num_items": 541,
+  "truncated_at_max_new_tokens": 5,
+  "removed_think_block": 537,
+  "unclosed_think": 4,
+  "empty_response": 4,
+  "mean_new_tokens": 870.1,
+  "max_new_tokens_seen": 8192
+}
+{
+  "generated": 541,
+  "wall_seconds": 17741.7,
+  "gpu_hours": 9.856,
+  "num_gpus": 2,
+  "slurm_job_id": "34693",
+  "finished_at": "2026-11-30T10:08:18"
+}
+total GPU-hours over 1 session(s): 9.856
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-14B/thinking_sample_s2/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.8724584103512015
+instruction-level: 0.9124700239808153
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-14B/thinking_sample_s2/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.8964879852125693
+instruction-level: 0.9280575539568345

@@ -1,0 +1,88 @@
+I1129 23:54:42.474665 139721120544576 evaluation_main.py:57] Generating eval_results_strict...
+E1129 23:54:43.138326 139721120544576 instructions.py:168] Unable to detect language for text හෙර්වාවාරියාවේ පාර්වාරියාංශාවක් වායියාවේ පැවීම් කැයි අන්වාරියාවේ පැවීම් කැයි, අවසින් අවාර්යයා පැවීම් කැයි අන්වාරියාවක් දෙස් ගැනීම් පැවීම් කැයි. due to No features in text.
+I1129 23:54:43.370922 139721120544576 evaluation_main.py:63] Accuracy: 0.595194
+I1129 23:54:43.393213 139721120544576 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/thinking_sample_s0/eval_results_strict.jsonl
+I1129 23:54:43.394100 139721120544576 evaluation_main.py:57] Generating eval_results_loose...
+E1129 23:54:43.896637 139721120544576 instructions.py:168] Unable to detect language for text හෙර්වාවාරියාවේ පාර්වාරියාංශාවක් වායියාවේ පැවීම් කැයි අන්වාරියාවේ පැවීම් කැයි, අවසින් අවාර්යයා පැවීම් කැයි අන්වාරියාවක් දෙස් ගැනීම් පැවීම් කැයි. due to No features in text.
+I1129 23:54:44.255684 139721120544576 evaluation_main.py:63] Accuracy: 0.635860
+I1129 23:54:44.278898 139721120544576 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/thinking_sample_s0/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/thinking_sample_s0/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.5951940850277264
+instruction-level: 0.6942446043165468
+
+change_case 0.7752808988764045
+combination 0.4461538461538462
+detectable_content 0.9433962264150944
+detectable_format 0.8853503184713376
+keywords 0.6503067484662577
+language 0.5483870967741935
+length_constraints 0.6223776223776224
+punctuation 0.3333333333333333
+startend 0.8656716417910447
+
+change_case:capital_word_frequency 0.84
+change_case:english_capital 0.6
+change_case:english_lowercase 0.8461538461538461
+combination:repeat_prompt 0.4634146341463415
+combination:two_responses 0.4166666666666667
+detectable_content:number_placeholders 0.9259259259259259
+detectable_content:postscript 0.9615384615384616
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.7096774193548387
+detectable_format:number_highlighted_sections 0.8541666666666666
+detectable_format:title 0.972972972972973
+keywords:existence 0.7692307692307693
+keywords:forbidden_words 0.6530612244897959
+keywords:frequency 0.5952380952380952
+keywords:letter_frequency 0.5757575757575758
+language:response_language 0.5483870967741935
+length_constraints:nth_paragraph_first_word 0.5
+length_constraints:number_paragraphs 0.48148148148148145
+length_constraints:number_sentences 0.7307692307692307
+length_constraints:number_words 0.6153846153846154
+punctuation:no_comma 0.3333333333333333
+startend:end_checker 0.8461538461538461
+startend:quotation 0.8780487804878049
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/thinking_sample_s0/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.6358595194085028
+instruction-level: 0.7314148681055156
+
+change_case 0.8202247191011236
+combination 0.49230769230769234
+detectable_content 0.9433962264150944
+detectable_format 0.910828025477707
+keywords 0.656441717791411
+language 0.5483870967741935
+length_constraints 0.6783216783216783
+punctuation 0.4696969696969697
+startend 0.8955223880597015
+
+change_case:capital_word_frequency 0.92
+change_case:english_capital 0.64
+change_case:english_lowercase 0.8717948717948718
+combination:repeat_prompt 0.5121951219512195
+combination:two_responses 0.4583333333333333
+detectable_content:number_placeholders 0.9259259259259259
+detectable_content:postscript 0.9615384615384616
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.8387096774193549
+detectable_format:number_highlighted_sections 0.8541666666666666
+detectable_format:title 0.972972972972973
+keywords:existence 0.7692307692307693
+keywords:forbidden_words 0.6530612244897959
+keywords:frequency 0.5952380952380952
+keywords:letter_frequency 0.6060606060606061
+language:response_language 0.5483870967741935
+length_constraints:nth_paragraph_first_word 0.6666666666666666
+length_constraints:number_paragraphs 0.5555555555555556
+length_constraints:number_sentences 0.7884615384615384
+length_constraints:number_words 0.6346153846153846
+punctuation:no_comma 0.4696969696969697
+startend:end_checker 0.8846153846153846
+startend:quotation 0.9024390243902439

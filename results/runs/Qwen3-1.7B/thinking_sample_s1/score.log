@@ -1,0 +1,86 @@
+I1130 04:04:03.176727 140691284010816 evaluation_main.py:57] Generating eval_results_strict...
+I1130 04:04:05.108008 140691284010816 evaluation_main.py:63] Accuracy: 0.717190
+I1130 04:04:05.133080 140691284010816 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_sample_s1/eval_results_strict.jsonl
+I1130 04:04:05.133973 140691284010816 evaluation_main.py:57] Generating eval_results_loose...
+I1130 04:04:06.188394 140691284010816 evaluation_main.py:63] Accuracy: 0.761553
+I1130 04:04:06.217372 140691284010816 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_sample_s1/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_sample_s1/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.7171903881700554
+instruction-level: 0.7805755395683454
+
+change_case 0.7752808988764045
+combination 0.6461538461538462
+detectable_content 0.9622641509433962
+detectable_format 0.9426751592356688
+keywords 0.7730061349693251
+language 0.8064516129032258
+length_constraints 0.6853146853146853
+punctuation 0.45454545454545453
+startend 0.9253731343283582
+
+change_case:capital_word_frequency 0.68
+change_case:english_capital 0.76
+change_case:english_lowercase 0.8461538461538461
+combination:repeat_prompt 0.6341463414634146
+combination:two_responses 0.6666666666666666
+detectable_content:number_placeholders 1.0
+detectable_content:postscript 0.9230769230769231
+detectable_format:constrained_response 1.0
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.8064516129032258
+detectable_format:number_highlighted_sections 0.9791666666666666
+detectable_format:title 1.0
+keywords:existence 0.9230769230769231
+keywords:forbidden_words 0.7346938775510204
+keywords:frequency 0.8571428571428571
+keywords:letter_frequency 0.5454545454545454
+language:response_language 0.8064516129032258
+length_constraints:nth_paragraph_first_word 0.75
+length_constraints:number_paragraphs 0.6666666666666666
+length_constraints:number_sentences 0.6730769230769231
+length_constraints:number_words 0.6923076923076923
+punctuation:no_comma 0.45454545454545453
+startend:end_checker 0.8846153846153846
+startend:quotation 0.9512195121951219
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/thinking_sample_s1/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.7615526802218114
+instruction-level: 0.8213429256594724
+
+change_case 0.8089887640449438
+combination 0.7538461538461538
+detectable_content 0.9622641509433962
+detectable_format 0.9617834394904459
+keywords 0.8282208588957055
+language 0.8064516129032258
+length_constraints 0.7272727272727273
+punctuation 0.5303030303030303
+startend 0.9402985074626866
+
+change_case:capital_word_frequency 0.72
+change_case:english_capital 0.8
+change_case:english_lowercase 0.8717948717948718
+combination:repeat_prompt 0.6829268292682927
+combination:two_responses 0.875
+detectable_content:number_placeholders 1.0
+detectable_content:postscript 0.9230769230769231
+detectable_format:constrained_response 1.0
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.9032258064516129
+detectable_format:number_highlighted_sections 0.9791666666666666
+detectable_format:title 1.0
+keywords:existence 0.9230769230769231
+keywords:forbidden_words 0.8367346938775511
+keywords:frequency 0.9047619047619048
+keywords:letter_frequency 0.6060606060606061
+language:response_language 0.8064516129032258
+length_constraints:nth_paragraph_first_word 0.8333333333333334
+length_constraints:number_paragraphs 0.7407407407407407
+length_constraints:number_sentences 0.7307692307692307
+length_constraints:number_words 0.6923076923076923
+punctuation:no_comma 0.5303030303030303
+startend:end_checker 0.9230769230769231
+startend:quotation 0.9512195121951219

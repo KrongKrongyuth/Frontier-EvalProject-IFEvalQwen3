@@ -1,0 +1,86 @@
+I1125 23:02:22.873634 140169643996992 evaluation_main.py:57] Generating eval_results_strict...
+I1125 23:02:23.708495 140169643996992 evaluation_main.py:63] Accuracy: 0.595194
+I1125 23:02:23.726353 140169643996992 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/greedy_r3/eval_results_strict.jsonl
+I1125 23:02:23.727479 140169643996992 evaluation_main.py:57] Generating eval_results_loose...
+I1125 23:02:24.780448 140169643996992 evaluation_main.py:63] Accuracy: 0.637708
+I1125 23:02:24.797817 140169643996992 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/greedy_r3/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/greedy_r3/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.5951940850277264
+instruction-level: 0.6882494004796164
+
+change_case 0.6292134831460674
+combination 0.6153846153846154
+detectable_content 0.8113207547169812
+detectable_format 0.9235668789808917
+keywords 0.5705521472392638
+language 0.6451612903225806
+length_constraints 0.6083916083916084
+punctuation 0.4696969696969697
+startend 0.8805970149253731
+
+change_case:capital_word_frequency 0.6
+change_case:english_capital 0.56
+change_case:english_lowercase 0.6923076923076923
+combination:repeat_prompt 0.6585365853658537
+combination:two_responses 0.5416666666666666
+detectable_content:number_placeholders 0.6296296296296297
+detectable_content:postscript 1.0
+detectable_format:constrained_response 0.9
+detectable_format:json_format 0.9411764705882353
+detectable_format:multiple_sections 1.0
+detectable_format:number_bullet_lists 0.7741935483870968
+detectable_format:number_highlighted_sections 0.9791666666666666
+detectable_format:title 0.9459459459459459
+keywords:existence 0.7692307692307693
+keywords:forbidden_words 0.4897959183673469
+keywords:frequency 0.5714285714285714
+keywords:letter_frequency 0.45454545454545453
+language:response_language 0.6451612903225806
+length_constraints:nth_paragraph_first_word 0.4166666666666667
+length_constraints:number_paragraphs 0.48148148148148145
+length_constraints:number_sentences 0.75
+length_constraints:number_words 0.5769230769230769
+punctuation:no_comma 0.4696969696969697
+startend:end_checker 0.9230769230769231
+startend:quotation 0.8536585365853658
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/greedy_r3/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.6377079482439926
+instruction-level: 0.7266187050359713
+
+change_case 0.6629213483146067
+combination 0.676923076923077
+detectable_content 0.8113207547169812
+detectable_format 0.9554140127388535
+keywords 0.6134969325153374
+language 0.6451612903225806
+length_constraints 0.6433566433566433
+punctuation 0.5606060606060606
+startend 0.9104477611940298
+
+change_case:capital_word_frequency 0.64
+change_case:english_capital 0.6
+change_case:english_lowercase 0.717948717948718
+combination:repeat_prompt 0.6829268292682927
+combination:two_responses 0.6666666666666666
+detectable_content:number_placeholders 0.6296296296296297
+detectable_content:postscript 1.0
+detectable_format:constrained_response 1.0
+detectable_format:json_format 1.0
+detectable_format:multiple_sections 1.0
+detectable_format:number_bullet_lists 0.8709677419354839
+detectable_format:number_highlighted_sections 0.9791666666666666
+detectable_format:title 0.9459459459459459
+keywords:existence 0.7692307692307693
+keywords:forbidden_words 0.5918367346938775
+keywords:frequency 0.6190476190476191
+keywords:letter_frequency 0.45454545454545453
+language:response_language 0.6451612903225806
+length_constraints:nth_paragraph_first_word 0.5
+length_constraints:number_paragraphs 0.5925925925925926
+length_constraints:number_sentences 0.7692307692307693
+length_constraints:number_words 0.5769230769230769
+punctuation:no_comma 0.5606060606060606
+startend:end_checker 0.9615384615384616
+startend:quotation 0.8780487804878049

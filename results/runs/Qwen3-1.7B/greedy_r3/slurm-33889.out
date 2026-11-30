@@ -1,0 +1,56 @@
+host=ist-gpu-05 job=33889 model=Qwen/Qwen3-1.7B revision=70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+index, name, memory.total [MiB], driver_version
+0, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:32<00:32, 32.43s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 16.55s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.93s/it]
+=== Exact model input for the first prompt ===
+<|im_start|>user
+Write a 300+ word summary of the wikipedia page "https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part 1*, *highlighted section part 2*, *highlighted section part 3*.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+=== end ===
+541 prompts, 0 already done, 541 to generate
+[22:30:12] 32/541 done, 171s
+[22:32:35] 64/541 done, 315s
+[22:34:58] 96/541 done, 458s
+[22:36:05] 128/541 done, 524s
+[22:38:26] 160/541 done, 666s
+[22:39:02] 192/541 done, 701s
+[22:41:23] 224/541 done, 842s
+[22:43:44] 256/541 done, 983s
+[22:46:04] 288/541 done, 1124s
+[22:48:24] 320/541 done, 1264s
+[22:50:44] 352/541 done, 1404s
+[22:53:04] 384/541 done, 1544s
+[22:55:24] 416/541 done, 1684s
+[22:57:43] 448/541 done, 1823s
+[23:00:03] 480/541 done, 1962s
+[23:02:22] 512/541 done, 2101s
+[23:04:26] 541/541 done, 2226s
+{
+  "num_items": 541,
+  "truncated_at_max_new_tokens": 29,
+  "removed_think_block": 0,
+  "unclosed_think": 0,
+  "empty_response": 0,
+  "mean_new_tokens": 364.7,
+  "max_new_tokens_seen": 2048
+}
+{
+  "generated": 541,
+  "wall_seconds": 2226.1,
+  "gpu_hours": 0.618,
+  "num_gpus": 1,
+  "slurm_job_id": "33889",
+  "finished_at": "2026-11-25T23:04:27"
+}
+total GPU-hours over 1 session(s): 0.618
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/greedy_r3/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.6857670979667283
+instruction-level: 0.7637889688249401
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-1.7B/greedy_r3/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.7301293900184843
+instruction-level: 0.7985611510791367

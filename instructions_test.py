@@ -1088,6 +1088,59 @@ I love it too much. I'll just have to make sure to eat it in moderation.
   The letter P appears 3 times in this message.
     """
 
+  def test_letter_frequency_checker_non_alpha_character(self):
+    """A supplied symbol is counted as given, not replaced by a random letter."""
+    instruction_id = 'keywords:letter_frequency'
+    message = 'Wow! Great! Amazing! Yes!'  # four '!'
+    for _ in range(20):
+      instruction = instructions.LetterFrequencyChecker(instruction_id)
+      instruction.build_description(
+          letter='!',
+          let_frequency=4,
+          let_relation=instructions._COMPARISON_RELATION[1],
+      )
+      self.assertEqual(instruction.get_instruction_args()['letter'], '!')
+      self.assertTrue(instruction.check_following(message))
+
+    instruction = instructions.LetterFrequencyChecker(instruction_id)
+    instruction.build_description(
+        letter='#',
+        let_frequency=5,
+        let_relation=instructions._COMPARISON_RELATION[1],
+    )
+    self.assertFalse(instruction.check_following('#a #b #c #d'))
+
+  def test_letter_frequency_checker_rejects_multi_character(self):
+    """A multi-character `letter` is an error, not a silent random draw."""
+    instruction = instructions.LetterFrequencyChecker(
+        'keywords:letter_frequency'
+    )
+    with self.assertRaises(ValueError):
+      instruction.build_description(
+          letter='ab',
+          let_frequency=1,
+          let_relation=instructions._COMPARISON_RELATION[1],
+      )
+
+  @parameterized.named_parameters(
+      ('lowercase_ambiguous', 'change_case:english_lowercase',
+       instructions.LowercaseLettersEnglishChecker,
+       '"seaside haven properties"'),
+      ('lowercase_single_word', 'change_case:english_lowercase',
+       instructions.LowercaseLettersEnglishChecker, 'inscriptions'),
+      ('capital_ambiguous', 'change_case:english_capital',
+       instructions.CapitalLettersEnglishChecker,
+       '"SEASIDE SANCTUARY ESTATES"'),
+  )
+  def test_language_checks_are_deterministic(self, instruction_id,
+                                             checker_cls, response):
+    """Short texts that unseeded langdetect labels differently across calls
+    (taken from real Qwen3 responses) must always get the same verdict."""
+    instruction = checker_cls(instruction_id)
+    instruction.build_description()
+    verdicts = {instruction.check_following(response) for _ in range(100)}
+    self.assertLen(verdicts, 1)
+
   def test_letter_frequency_checker(self):
     """Test the frequency of letters."""
     instruction_id = 'keywords:letter_frequency'

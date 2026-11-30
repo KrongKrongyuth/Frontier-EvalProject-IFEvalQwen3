@@ -1,0 +1,3 @@
+job 33900/33901 on ist-gpu-10 ended NODE_FAIL after ~1:12 (1 GPU); run_config.json sessions miss this time - add 1.2 GPU-h from sacct. Resumed by the next job.
+jobs 33942/33943 FAILED with CUDA OOM (fragmentation) after ~0:12 (1 GPU, ~0.2 GPU-h, not in run_config sessions). Resubmitted with PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True, same batch size.
+Abandoned at batch 16: OOM with 8192 new tokens (0.6B/1.7B jobs 33946/33947 at ~30 GB allocated; 4B job 33902 cancelled pre-emptively at 80/541). Restarted from scratch as thinking_greedy_r1 with --batch_size 8; kept to measure batch-size sensitivity on overlapping items.

@@ -1,0 +1,55 @@
+host=ist-gpu-05 job=33748 model=Qwen/Qwen3-0.6B revision=c1899de289a04d12100db370d81485cdf75e47ca
+index, name, memory.total [MiB], driver_version
+0, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+=== Exact model input for the first prompt ===
+<|im_start|>user
+Write a 300+ word summary of the wikipedia page "https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part 1*, *highlighted section part 2*, *highlighted section part 3*.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+=== end ===
+541 prompts, 0 already done, 541 to generate
+[15:42:59] 32/541 done, 163s
+[15:45:15] 64/541 done, 299s
+[15:47:30] 96/541 done, 434s
+[15:47:59] 128/541 done, 464s
+[15:50:14] 160/541 done, 598s
+[15:52:27] 192/541 done, 731s
+[15:54:41] 224/541 done, 866s
+[15:56:55] 256/541 done, 999s
+[15:58:21] 288/541 done, 1086s
+[16:00:35] 320/541 done, 1219s
+[16:02:47] 352/541 done, 1352s
+[16:05:00] 384/541 done, 1484s
+[16:07:13] 416/541 done, 1617s
+[16:09:25] 448/541 done, 1749s
+[16:11:37] 480/541 done, 1881s
+[16:13:49] 512/541 done, 2013s
+[16:15:47] 541/541 done, 2131s
+{
+  "num_items": 541,
+  "truncated_at_max_new_tokens": 25,
+  "removed_think_block": 0,
+  "unclosed_think": 0,
+  "empty_response": 0,
+  "mean_new_tokens": 250.5,
+  "max_new_tokens_seen": 2048
+}
+{
+  "generated": 541,
+  "wall_seconds": 2131.3,
+  "gpu_hours": 0.592,
+  "num_gpus": 1,
+  "slurm_job_id": "33748",
+  "finished_at": "2026-11-25T16:15:47"
+}
+total GPU-hours over 1 session(s): 0.592
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/greedy_r1/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.5914972273567468
+instruction-level: 0.6858513189448441
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-0.6B/greedy_r1/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.6395563770794824
+instruction-level: 0.7266187050359713

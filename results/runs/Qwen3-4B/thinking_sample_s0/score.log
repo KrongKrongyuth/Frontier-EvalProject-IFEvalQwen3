@@ -1,0 +1,86 @@
+I1130 02:29:08.259945 140336490698560 evaluation_main.py:57] Generating eval_results_strict...
+I1130 02:29:12.708604 140336490698560 evaluation_main.py:63] Accuracy: 0.822551
+I1130 02:29:12.734720 140336490698560 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-4B/thinking_sample_s0/eval_results_strict.jsonl
+I1130 02:29:12.735645 140336490698560 evaluation_main.py:57] Generating eval_results_loose...
+I1130 02:29:13.413347 140336490698560 evaluation_main.py:63] Accuracy: 0.850277
+I1130 02:29:13.437021 140336490698560 evaluation_main.py:69] Generated: /ist-flash/users/krongk_intern/ifeval/runs/Qwen3-4B/thinking_sample_s0/eval_results_loose.jsonl
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-4B/thinking_sample_s0/eval_results_strict.jsonl Accuracy Scores:
+prompt-level: 0.822550831792976
+instruction-level: 0.8717026378896883
+
+change_case 0.7752808988764045
+combination 0.8
+detectable_content 0.9622641509433962
+detectable_format 0.9426751592356688
+keywords 0.8098159509202454
+language 0.9354838709677419
+length_constraints 0.8251748251748252
+punctuation 0.9545454545454546
+startend 0.9701492537313433
+
+change_case:capital_word_frequency 0.72
+change_case:english_capital 0.6
+change_case:english_lowercase 0.9230769230769231
+combination:repeat_prompt 0.7317073170731707
+combination:two_responses 0.9166666666666666
+detectable_content:number_placeholders 1.0
+detectable_content:postscript 0.9230769230769231
+detectable_format:constrained_response 1.0
+detectable_format:json_format 0.8235294117647058
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.8709677419354839
+detectable_format:number_highlighted_sections 0.9791666666666666
+detectable_format:title 1.0
+keywords:existence 0.9487179487179487
+keywords:forbidden_words 0.8163265306122449
+keywords:frequency 0.8333333333333334
+keywords:letter_frequency 0.6060606060606061
+language:response_language 0.9354838709677419
+length_constraints:nth_paragraph_first_word 0.75
+length_constraints:number_paragraphs 0.9259259259259259
+length_constraints:number_sentences 0.7692307692307693
+length_constraints:number_words 0.8461538461538461
+punctuation:no_comma 0.9545454545454546
+startend:end_checker 0.9615384615384616
+startend:quotation 0.975609756097561
+================================================================
+/ist-flash/users/krongk_intern/ifeval/runs/Qwen3-4B/thinking_sample_s0/eval_results_loose.jsonl Accuracy Scores:
+prompt-level: 0.8502772643253235
+instruction-level: 0.8908872901678657
+
+change_case 0.7865168539325843
+combination 0.8307692307692308
+detectable_content 0.9622641509433962
+detectable_format 0.9426751592356688
+keywords 0.8466257668711656
+language 0.9354838709677419
+length_constraints 0.8671328671328671
+punctuation 0.9545454545454546
+startend 0.9850746268656716
+
+change_case:capital_word_frequency 0.76
+change_case:english_capital 0.6
+change_case:english_lowercase 0.9230769230769231
+combination:repeat_prompt 0.7560975609756098
+combination:two_responses 0.9583333333333334
+detectable_content:number_placeholders 1.0
+detectable_content:postscript 0.9230769230769231
+detectable_format:constrained_response 1.0
+detectable_format:json_format 0.8235294117647058
+detectable_format:multiple_sections 0.9285714285714286
+detectable_format:number_bullet_lists 0.8709677419354839
+detectable_format:number_highlighted_sections 0.9791666666666666
+detectable_format:title 1.0
+keywords:existence 0.9487179487179487
+keywords:forbidden_words 0.8775510204081632
+keywords:frequency 0.8809523809523809
+keywords:letter_frequency 0.6363636363636364
+language:response_language 0.9354838709677419
+length_constraints:nth_paragraph_first_word 0.8333333333333334
+length_constraints:number_paragraphs 0.9629629629629629
+length_constraints:number_sentences 0.8269230769230769
+length_constraints:number_words 0.8653846153846154
+punctuation:no_comma 0.9545454545454546
+startend:end_checker 1.0
+startend:quotation 0.975609756097561

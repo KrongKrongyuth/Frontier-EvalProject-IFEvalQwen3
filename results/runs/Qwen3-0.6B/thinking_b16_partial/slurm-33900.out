@@ -1,0 +1,17 @@
+host=ist-gpu-10 job=33900 model=Qwen/Qwen3-0.6B revision=c1899de289a04d12100db370d81485cdf75e47ca
+index, name, memory.total [MiB], driver_version
+0, Tesla V100-SXM2-32GB, 32768 MiB, 535.54.03
+=== Exact model input for the first prompt ===
+<|im_start|>user
+Write a 300+ word summary of the wikipedia page "https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli". Do not use any commas and highlight at least 3 sections that has titles in markdown format, for example *highlighted section part 1*, *highlighted section part 2*, *highlighted section part 3*.<|im_end|>
+<|im_start|>assistant
+
+=== end ===
+541 prompts, 0 already done, 541 to generate
+[23:05:23] 16/541 done, 32s
+[23:05:51] 32/541 done, 60s
+[23:21:59] 48/541 done, 1029s
+[23:38:07] 64/541 done, 1996s
+[23:47:37] 80/541 done, 2567s
+[00:03:43] 96/541 done, 3532s
+[00:04:13] 112/541 done, 3562s

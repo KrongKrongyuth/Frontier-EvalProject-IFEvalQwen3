@@ -1,0 +1,16 @@
+--- a/instruction_following_eval/instructions.py
++++ b/instruction_following_eval/instructions.py
+@@ -26,6 +26,13 @@
+ 
+ from instruction_following_eval import instructions_util
+ 
++# langdetect samples n-grams at random on every call and is unseeded by default,
++# so short or ambiguous responses (e.g. "inscriptions", "seaside haven
++# properties") get a different language on different runs, which flips the
++# change_case:english_* and language:response_language verdicts. A fixed seed
++# makes each text always map to the same language.
++langdetect.DetectorFactory.seed = 0
++
+ 
+ _InstructionArgsDtype = Optional[Dict[str, Union[int, str, Sequence[str]]]]
+ 
